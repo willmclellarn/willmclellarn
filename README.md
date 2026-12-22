@@ -1,38 +1,22 @@
-# Helloooooo Github 👋
+# Will McLellarn
 
-I'm Will. AI engineer, founder, builder.
+Founder of **General Dev**.
 
-I make tools to help humans be **healthier, happier, and more capable**.
+**AI systems + products for health & wellness brands.**
 
-Behavior first. AI second. Humans dictate what we do. Technology helps us do it. Never the other way around.
+We work with health and wellness operators to pick the AI work that moves a real number, then we build it and stay on the results.
 
-## What I'm Building
+**[Book a 30-min call](https://cal.com/gendev/30min?utm_source=github&utm_medium=social&utm_campaign=profile_readme&utm_content=cta_book_call)**
 
-- **Linear BJJ** — AI BJJ coach. Text + voice. Log sessions, track your game, get feedback. Tools that meet you on the mat. 🥋
-- **Mingler** — The old institutions of community are decaying. AI that builds new ones — turning audiences into friendships.
-- **[Organic Memory](https://github.com/willmclellarn/organic-memory)** — Open protocol for personal AI memory. Your patterns, owned by you, queryable by any AI you authorize.
+[general.dev](https://general.dev/?utm_source=github&utm_medium=social&utm_campaign=profile_readme&utm_content=site_link)
 
-All under **[General Dev](https://general.dev)** — the studio behind the work.
+## What General Dev does
 
-Also still running **Cardinal eCom**, where the same systems thinking goes into Shopify + subscription infrastructure for serious operators.
+We're software engineers who've run ecommerce businesses. We partner with health and wellness founders to decide where AI can make or save money, ship the system, and review the numbers together.
 
-## The Thesis
+Bring one number: conversion, AOV, subscriber churn, or LTV. In 30 minutes we'll pick one way AI could help move it, what to build first, and how to tell if it pays off.
 
-- **Behavior first.** Tech that decides for you, captures your attention, or replaces your judgment is pointed the wrong way.
-- **Amplify, don't replace.** AI that makes people extraordinary — not AI that makes people obsolete.
-- **Live well.** Health, happiness, capability. Train hard, ship hard, sleep well.
+## Elsewhere
 
-## Outside The Keyboard
-
-- BJJ & wrestling 🥋 — the truest mirror I've found
-- Strength training & breathwork
-- Cooking 👨‍🍳
-- Living between Denver, Portland, and CDMX 🇲🇽
-- Reading, thinking, pressure-testing ideas 📘
-
-## Say Hi
-
-- Site: https://www.mclellarn.com
-- Substack: https://willmclellarn.substack.com
-- X: https://twitter.com/willmclellarn
-- Email: w@general.dev
+- X: [@willmclellarn](https://x.com/willmclellarn)
+- YouTube: [@willmclellarn](https://www.youtube.com/@willmclellarn)
